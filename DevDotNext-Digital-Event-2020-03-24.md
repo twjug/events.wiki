@@ -1,4 +1,4 @@
-[dev.next Digital Event](https://www.devdotnext.com/digital)
+[dev.next Digital Event 2020](https://www.devdotnext.com/digital)
 
 "Opening Keynote" (Venkat Subramaniam, DevDotNext Founder)
 Replay: https://youtu.be/BAqFhqKFHw8
